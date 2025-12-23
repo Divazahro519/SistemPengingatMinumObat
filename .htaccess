@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Redirect ke index.php jika file tidak ditemukan
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
+
+# Error pages
+ErrorDocument 404 /SISTEM_PENGINGAT_OBAT/index.php
